@@ -24,7 +24,7 @@ LCR keeps the full TWRP feature set and adds its own branding and tooling.
 ## Extras
 
 - **Magisk bundled** in the ramdisk at `/system/etc/lcr/Magisk.apk`
-- **LCR Tools** — see [[LCR-Tools]]
+- **LCR Tools** — see [LCR-Tools](LCR-Tools)
 
 ## Devices
 

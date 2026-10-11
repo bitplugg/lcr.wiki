@@ -11,7 +11,7 @@ fastboot --disable-verity --disable-verification flash vbmeta vbmeta.img
 ```
 
 ### Internal storage is unreadable / encrypted
-**Planned.** Crypto/decryption is not enabled yet (see [[Features]]). You can still use LCR to wipe or format `/data`, or flash in a decrypted state. FBE metadata decryption is on the roadmap.
+**Planned.** Crypto/decryption is not enabled yet (see [Features](Features)). You can still use LCR to wipe or format `/data`, or flash in a decrypted state. FBE metadata decryption is on the roadmap.
 
 ### Magisk install fails from LCR Tools
 Ensure the bundled APK exists at `/system/etc/lcr/Magisk.apk`, or pass a path:

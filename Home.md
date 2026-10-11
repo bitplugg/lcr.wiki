@@ -8,10 +8,10 @@
 
 ## Quick links
 
-- [[Installation]] — how to flash LCR
-- [[Features]] — what is included
-- [[LCR-Tools]] — the built-in recovery scripts
-- [[Building]] — build it yourself / CI
+- [Installation](Installation) — how to flash LCR
+- [Features](Features) — what is included
+- [LCR-Tools](LCR-Tools) — the built-in recovery scripts
+- [Building](Building) — build it yourself / CI
 
 ## At a glance
 
